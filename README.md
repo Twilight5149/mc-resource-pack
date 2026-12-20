@@ -1,0 +1,2 @@
+# mc-resource-pack
+Yes
